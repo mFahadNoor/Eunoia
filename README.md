@@ -2,6 +2,11 @@
 
 Eunoia is a feature-rich productivity app built with React Native and Expo, designed to help users stay organized, focused, and intentional. It includes modules for notes, journaling, budgeting, and focus sessions—all integrated into a unified experience backed by Firebase.
 
+## Preview
+![Home](./img/home.jpg)
+![Notes](./img/notes.jpg)
+![Focus](./img/focus.jpg)
+
 ## Features
 
 - **Notes Module** 
@@ -31,7 +36,9 @@ Eunoia is a feature-rich productivity app built with React Native and Expo, desi
    npm install
    ```
 
-2. Start the app
+2. Add all the required entries in `utils/firebase.ts`
+
+3. Start the app
 
    ```bash
    npx expo start
